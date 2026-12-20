@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>京都 1泊2日｜2027.1.18–19</title>
+<meta name="description" content="2027年1月18日〜19日、冬の京都1泊2日の日程表。岡崎・無鄰菴、チームラボと屋上足湯、先斗町の夜、鴨川沿いの朝ごはん、お香作りといちご抹茶パフェ、夕方の軽いごはん3案。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#f3eee1;
+  --paper-2:#e9e0cd;
+  --card:#fbf8ef;
+  --ink:#211d16;
+  --ink-soft:#655c4c;
+  --line:#d8cbb0;
+  --gold:#a37f3d;
+  --gold-soft:#c8ab6d;
+  --shu:#a63d2c;
+  --night:#1c1a16;
+  --night-ink:#f1e9d7;
+  --shadow:0 24px 60px rgba(58,44,20,.16);
+  --radius:22px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#161410;
+    --paper-2:#211d17;
+    --card:#201c16;
+    --ink:#f0e8d8;
+    --ink-soft:#bdb09a;
+    --line:#443b2c;
+    --gold:#c9a45c;
+    --gold-soft:#a98a4e;
+    --shu:#d97762;
+    --night:#0f0e0c;
+    --night-ink:#f1e9d7;
+    --shadow:0 24px 60px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",sans-serif;
+  font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.serif{font-family:"Shippori Mincho","Hiragino Mincho ProN",serif}
+a{color:inherit}
+::selection{background:var(--gold);color:#fff}
+
+/* ---------- cover ---------- */
+.cover{position:relative;overflow:hidden;background:#191713;color:#f6efdd}
+.cover .bg{width:100%;height:auto}
+.cover::after{content:"";position:absolute;top:0;left:0;right:0;height:150px;background:linear-gradient(to bottom,rgba(13,12,10,.38),transparent);pointer-events:none}
+.cover-top{
+  position:absolute;z-index:2;top:0;left:0;right:0;
+  display:flex;justify-content:space-between;align-items:flex-start;gap:16px;
+  padding:calc(22px + env(safe-area-inset-top,0px)) clamp(20px,5vw,56px) 0;
+  font-size:.82rem;letter-spacing:.34em;font-weight:700;
+  text-shadow:0 1px 14px rgba(13,12,10,.65);
+}
+.cover-top .season{writing-mode:vertical-rl;letter-spacing:.5em;font-family:"Shippori Mincho",serif;font-size:1rem;font-weight:600}
+.cover-inner{position:relative;z-index:2;width:min(1120px,100%);margin:0 auto;padding:clamp(38px,6vh,60px) clamp(20px,5vw,56px) clamp(42px,7vh,72px)}
+.cover .dates{
+  display:inline-flex;align-items:center;gap:14px;margin:0 0 18px;
+  font-size:clamp(.95rem,2.6vw,1.12rem);letter-spacing:.22em;font-weight:700;
+}
+.cover .dates::before{content:"";width:44px;height:1px;background:var(--gold-soft)}
+.cover h1{
+  margin:0;font-weight:700;line-height:1.08;letter-spacing:.1em;
+  font-size:clamp(3.4rem,13vw,8.2rem);text-shadow:0 6px 40px rgba(0,0,0,.45);
+}
+.cover .lead{margin:26px 0 0;font-size:clamp(1rem,3vw,1.2rem);letter-spacing:.14em;color:#f3ecd9}
+.scroll-cue{position:absolute;z-index:2;right:clamp(20px,5vw,56px);bottom:clamp(42px,7vh,72px);display:none;text-align:center;font-size:.72rem;letter-spacing:.4em;color:rgba(246,239,221,.85)}
+.scroll-cue::after{content:"";display:block;width:1px;height:52px;margin:10px auto 0;background:linear-gradient(rgba(246,239,221,.9),transparent)}
+
+
+/* ---------- nav ---------- */
+nav.bar{
+  position:sticky;top:0;z-index:30;
+  background:color-mix(in srgb,var(--paper) 88%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+nav.bar .inner{max-width:1120px;margin:0 auto;padding:10px clamp(16px,4vw,40px);display:flex;align-items:center;gap:8px}
+nav.bar .brand{font-family:"Shippori Mincho",serif;font-weight:700;letter-spacing:.18em;margin-right:auto;white-space:nowrap}
+nav.bar a{
+  text-decoration:none;font-size:.9rem;font-weight:700;letter-spacing:.08em;
+  padding:8px 16px;min-height:42px;display:inline-flex;align-items:center;border-radius:999px;
+}
+nav.bar a:not(.brand){border:1px solid var(--line);background:var(--card)}
+nav.bar a:active{background:var(--paper-2)}
+@media(max-width:560px){
+  nav.bar .brand{display:none}
+  nav.bar .inner{justify-content:center;padding-inline:10px}
+  nav.bar a{padding-inline:13px;font-size:.86rem}
+}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(18px,4.5vw,44px)}
+section{scroll-margin-top:72px}
+
+/* ---------- intro ---------- */
+.intro{padding:clamp(64px,10vh,110px) 0 10px;text-align:center}
+.intro .kicker{margin:0 0 18px;color:var(--gold);font-size:.82rem;font-weight:700;letter-spacing:.42em}
+.intro h2{margin:0 auto;max-width:18em;font-size:clamp(1.7rem,5.4vw,2.7rem);line-height:1.55;font-weight:600;letter-spacing:.06em}
+.intro p{margin:22px auto 0;max-width:36em;color:var(--ink-soft)}
+.day-links{display:grid;gap:14px;margin:46px 0 0;text-align:left}
+@media(min-width:760px){.day-links{grid-template-columns:1fr 1fr}}
+.day-links a{
+  position:relative;display:block;text-decoration:none;overflow:hidden;border-radius:var(--radius);
+  min-height:190px;color:#f6efdd;box-shadow:var(--shadow);
+}
+.day-links img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.day-links a:hover img{transform:scale(1.045)}
+.day-links a::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(13,12,10,.82),rgba(13,12,10,.12) 65%)}
+.day-links .txt{position:relative;z-index:1;padding:120px 24px 22px}
+.day-links .d{font-size:.8rem;font-weight:700;letter-spacing:.32em;color:#e9dcbc}
+.day-links .t{font-family:"Shippori Mincho",serif;font-size:1.45rem;font-weight:700;letter-spacing:.08em;line-height:1.45}
+.day-links .s{font-size:.9rem;color:#eee4cd}
+
+/* ---------- day headers ---------- */
+.day{padding-top:clamp(76px,11vh,124px)}
+.day-head{position:relative;margin-bottom:44px}
+.day-head .num{
+  font-family:"Shippori Mincho",serif;font-weight:800;line-height:.9;
+  font-size:clamp(5.2rem,17vw,10rem);color:transparent;
+  -webkit-text-stroke:1.5px var(--gold-soft);opacity:.75;user-select:none;
+}
+.day-head .meta{margin-top:-.55em;position:relative}
+.day-head .date{margin:0;color:var(--shu);font-weight:700;letter-spacing:.3em;font-size:.9rem}
+.day-head h2{margin:4px 0 8px;font-size:clamp(1.9rem,6vw,3rem);font-weight:700;letter-spacing:.07em;line-height:1.35}
+.day-head p{margin:0;color:var(--ink-soft);max-width:38em}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;top:10px;bottom:10px;left:19px;width:1px;
+  background:linear-gradient(var(--gold-soft),var(--line) 18%,var(--line) 82%,var(--gold-soft));
+}
+@media(min-width:860px){.timeline::before{left:50%}}
+.stop{position:relative;padding:0 0 34px 52px}
+@media(min-width:860px){
+  .stop{width:50%;padding:0 52px 46px 0}
+  .stop:nth-child(even){margin-left:50%;padding:0 0 46px 52px}
+}
+.stop .node{
+  position:absolute;top:26px;left:12px;width:15px;height:15px;border-radius:50%;
+  background:var(--paper);border:3px solid var(--gold);z-index:2;
+}
+.stop.major .node{background:var(--shu);border-color:var(--shu);box-shadow:0 0 0 6px color-mix(in srgb,var(--shu) 18%,transparent)}
+@media(min-width:860px){
+  .stop .node{left:auto;right:-8px}
+  .stop:nth-child(even) .node{right:auto;left:-8px}
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 14px 38px rgba(58,44,20,.1);
+}
+.card .photo{position:relative;overflow:hidden}
+.card .photo img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;transition:transform .9s ease}
+.card:hover .photo img{transform:scale(1.035)}
+.card .photo.tall img{aspect-ratio:4/3}
+.card .photo .caption{
+  position:absolute;left:0;right:0;bottom:0;padding:34px 20px 12px;color:#f6efdd;
+  background:linear-gradient(transparent,rgba(13,12,10,.72));
+  font-size:.84rem;letter-spacing:.1em;
+}
+.card .body{padding:22px 24px 24px}
+.time-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.time{font-family:"Shippori Mincho",serif;font-size:1.55rem;font-weight:800;letter-spacing:.04em;color:var(--shu);line-height:1.2;font-variant-numeric:tabular-nums}
+.time small{font-size:.78rem;font-weight:600;letter-spacing:.14em}
+.move{font-size:.82rem;font-weight:700;letter-spacing:.06em;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:2px 12px;background:var(--paper)}
+.card h3{margin:8px 0 6px;font-size:1.42rem;line-height:1.45;font-weight:700;letter-spacing:.04em}
+.card p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.card p + p{margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font-size:.82rem;font-weight:700;letter-spacing:.05em;background:var(--paper-2);border-radius:999px;padding:4px 13px}
+.map-link{
+  display:inline-flex;align-items:center;gap:7px;margin-top:18px;min-height:44px;
+  text-decoration:none;font-weight:700;font-size:.9rem;letter-spacing:.06em;color:var(--ink);
+  border:1px solid var(--gold-soft);border-radius:999px;padding:8px 18px;background:transparent;
+  transition:background .25s,color .25s;
+}
+.map-link svg{width:15px;height:15px;flex:none;color:var(--shu)}
+.map-link:hover,.map-link:active{background:var(--night);color:var(--night-ink)}
+.map-link:hover svg,.map-link:active svg{color:var(--gold-soft)}
+
+/* typographic cards */
+.card.type{background:var(--night);color:var(--night-ink);border-color:transparent}
+.card.type p{color:#cfc3a8}
+.card.type .move{background:transparent;border-color:rgba(241,233,215,.35);color:var(--gold-soft)}
+.card.type .time{color:var(--gold-soft)}
+.card.type .map-link{color:var(--night-ink);border-color:rgba(241,233,215,.4)}
+.card.type .map-link:hover{background:var(--night-ink);color:var(--night)}
+.route-line{display:flex;align-items:center;gap:14px;margin:18px 0 4px;font-family:"Shippori Mincho",serif}
+.route-line .place{font-size:1.3rem;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+.route-line .track{flex:1;height:1px;background:rgba(241,233,215,.4);position:relative;min-width:34px}
+.route-line .track::after{content:"";position:absolute;right:0;top:50%;width:7px;height:7px;border-top:1.5px solid var(--gold-soft);border-right:1.5px solid var(--gold-soft);transform:translateY(-50%) rotate(45deg)}
+.route-line .dur{position:absolute;left:50%;top:-1.55em;transform:translateX(-50%);font-family:"Zen Kaku Gothic New",sans-serif;font-size:.76rem;letter-spacing:.14em;color:#cfc3a8;white-space:nowrap}
+.shopping-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.shopping-list div{border:1px solid rgba(241,233,215,.25);border-radius:14px;padding:14px 16px}
+.shopping-list .k{font-size:.76rem;letter-spacing:.28em;color:var(--gold-soft);font-weight:700}
+.shopping-list .v{font-family:"Shippori Mincho",serif;font-size:1.08rem;font-weight:700;margin-top:2px}
+.moon{width:54px;height:54px;border-radius:50%;margin:6px 0 18px;background:radial-gradient(circle at 36% 34%,#f4e5bd,#c8ab6d 62%,#8f6f35);box-shadow:0 0 44px rgba(200,171,109,.5)}
+
+/* full-bleed interlude */
+.interlude{position:relative;margin:26px calc(50% - 50vw) 60px;overflow:hidden;background:#191713}
+.interlude img{width:100%;height:min(72svh,620px);object-fit:cover;object-position:center 58%}
+.interlude figcaption{
+  position:absolute;left:0;right:0;bottom:0;color:#f6efdd;
+  padding:70px clamp(20px,6vw,72px) 30px;
+  background:linear-gradient(transparent,rgba(13,12,10,.78));
+}
+.interlude .cap-t{font-family:"Shippori Mincho",serif;font-size:clamp(1.5rem,4.6vw,2.3rem);font-weight:700;letter-spacing:.12em;line-height:1.4}
+.interlude .cap-s{font-size:.92rem;letter-spacing:.1em;color:#e9e0ca}
+figure{margin:0}
+
+/* ---------- courses ---------- */
+.courses{margin-top:8px;scroll-margin-top:78px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--paper-2);border:1px solid var(--line);border-radius:18px;padding:6px}
+.tabs button{
+  appearance:none;border:none;background:transparent;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;font-weight:700;font-size:1rem;line-height:1.35;letter-spacing:.04em;
+  padding:13px 6px;min-height:62px;border-radius:13px;transition:background .25s,color .25s;
+}
+.tabs button small{display:block;font-weight:500;font-size:.76rem;margin-top:2px;letter-spacing:.08em}
+.tabs button[aria-selected="true"]{background:var(--night);color:var(--night-ink);box-shadow:0 10px 24px rgba(20,16,8,.28)}
+.tabs button[aria-selected="true"] small{color:var(--gold-soft)}
+.tabs button:focus-visible,.map-link:focus-visible,nav.bar a:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
+.panel{display:none;padding-top:26px}
+.panel.active{display:block;animation:panelIn .45s ease both}
+@keyframes panelIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.course-hero{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.course-hero img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:640px){.course-hero img{aspect-ratio:4/3}}
+.course-hero .txt{
+  position:absolute;left:0;right:0;bottom:0;color:#f6efdd;
+  padding:80px 26px 24px;background:linear-gradient(transparent,rgba(13,12,10,.82));
+}
+.course-hero .letter{font-family:"Shippori Mincho",serif;font-size:.9rem;letter-spacing:.4em;color:var(--gold-soft);font-weight:700}
+.course-hero h3{margin:2px 0 2px;font-size:clamp(1.55rem,5vw,2.2rem);letter-spacing:.07em;line-height:1.4}
+.course-hero p{margin:0;color:#e9e0ca;font-size:.95rem}
+.course-steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
+@media(min-width:860px){.course-steps{grid-template-columns:repeat(3,1fr)}}
+.course-steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.course-steps .when{font-size:.78rem;font-weight:700;letter-spacing:.26em;color:var(--shu)}
+.course-steps .what{font-family:"Shippori Mincho",serif;font-size:1.12rem;font-weight:700;line-height:1.5;margin:3px 0 4px}
+.course-steps p{margin:0;color:var(--ink-soft);font-size:.9rem;line-height:1.7}
+.course-steps .map-link{margin-top:12px;min-height:40px;padding:6px 15px;font-size:.85rem}
+.course-photo{margin-top:22px;border-radius:var(--radius);overflow:hidden;position:relative}
+.course-photo img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
+.course-photo figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:44px 22px 14px;color:#f6efdd;
+  background:linear-gradient(transparent,rgba(13,12,10,.72));font-size:.86rem;letter-spacing:.1em;
+}
+
+
+.dinner-head{margin:0 0 22px}
+.dinner-head .dinner-time{margin:0;font-family:"Shippori Mincho",serif;font-size:1.55rem;font-weight:800;color:var(--shu);letter-spacing:.04em;line-height:1.2}
+.dinner-head .dinner-time span{font-size:.82rem;font-weight:600;letter-spacing:.14em;margin-left:4px}
+.dinner-head h3{margin:6px 0 4px;font-size:clamp(1.5rem,5vw,2rem);letter-spacing:.06em;line-height:1.4}
+.dinner-head p{margin:0;color:var(--ink-soft);max-width:38em}
+
+/* ---------- closing ---------- */
+.closing{position:relative;margin-top:clamp(84px,12vh,130px);overflow:hidden;background:#191713;color:#f6efdd;text-align:center}
+.closing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.closing::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(13,12,10,.34),rgba(13,12,10,.78))}
+.closing .inner{position:relative;z-index:1;padding:clamp(90px,16vh,150px) 22px clamp(56px,9vh,84px)}
+.closing .rule{width:1px;height:54px;background:var(--gold-soft);margin:0 auto 28px}
+.closing h2{margin:0;font-size:clamp(1.8rem,6vw,3rem);font-weight:700;letter-spacing:.14em;line-height:1.6}
+.closing p{margin:18px 0 0;letter-spacing:.24em;font-size:.92rem;color:#e9dcbc}
+footer{padding:34px 20px calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center;color:var(--ink-soft);font-size:.84rem;letter-spacing:.22em}
+
+/* reveal */
+.reveal{opacity:.45;transform:translateY(22px);transition:opacity .75s ease,transform .75s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  nav.bar,.scroll-cue{display:none}
+  .cover{min-height:auto}
+  .panel{display:block!important}
+  .reveal{opacity:1;transform:none}
+  .card,.course-hero{box-shadow:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 表紙 -->
+<header class="cover">
+  <img class="bg" src="" data-b64-src="assets-b64/img-d06e50ba3aeb.jpg.b64" alt="夕焼け空の下、雪化粧した東寺の五重塔" width="900" height="600" fetchpriority="high">
+  <div class="cover-top">
+    <span>KYOTO</span>
+    <span class="season">冬の京都</span>
+  </div>
+  <div class="cover-inner">
+    <p class="dates">2027.1.18 – 19</p>
+    <h1>京都</h1>
+    <p class="lead">京の湯と京の味で温まる冬のたび。</p>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">SCROLL</div>
+</header>
+
+<nav class="bar" aria-label="ページ内メニュー">
+  <div class="inner">
+    <a class="brand" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">京都 一泊二日</a>
+    <a href="#day1">1日目</a>
+    <a href="#day2">2日目</a>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <section class="intro reveal">
+    <p class="kicker">二 日 間 の 流 れ</p>
+    <h2>冬の京都を、<br>ゆっくり味わう二日間。</h2>
+    <p>1日目は岡崎から祇園、先斗町へ。2日目は鴨川の朝ごはんからお香作り、錦市場、パフェと花見小路へ。夕食は3案から選べます。</p>
+    <div class="day-links">
+      <a href="#day1">
+        <img src="" data-b64-src="assets-b64/img-d3b863441438.jpg.b64" alt="無鄰菴の庭園" width="1536" height="1022" loading="lazy">
+        <div class="txt">
+          <div class="d">DAY 1 — 1.18 MON</div>
+          <div class="t">岡崎から、先斗町の夜へ</div>
+          <div class="s">岡北 ・ 無鄰菴 ・ チームラボ ・ 屋上足湯 ・ しゃぶしゃぶ</div>
+        </div>
+      </a>
+      <a href="#day2">
+        <img src="" data-b64-src="assets-b64/img-ccf19df1ed73.jpg.b64" alt="夕日に染まる鴨川" width="1600" height="1067" loading="lazy">
+        <div class="txt">
+          <div class="d">DAY 2 — 1.19 TUE</div>
+          <div class="t">鴨川の朝から、祇園の夕方へ</div>
+          <div class="s">Kacto ・ お香作り ・ 錦市場 ・ いちご抹茶パフェ ・ 夕ごはん3案</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 1日目 -->
+  <section class="day" id="day1">
+    <div class="day-head reveal">
+      <div class="num" aria-hidden="true">01</div>
+      <div class="meta">
+        <p class="date">2027.1.18 MON</p>
+        <h2>1日目 — 岡崎から先斗町へ</h2>
+        <p>お昼は岡崎のうどん、午後は無鄰菴のお庭とチームラボ。夕方は屋上足湯で日の入りを眺めて、先斗町でしゃぶしゃぶの夜です。</p>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card type">
+          <div class="body">
+            <div class="time-row"><span class="time">7:58</span><span class="move">東海道新幹線</span></div>
+            <h3>新横浜を出て京都へ</h3>
+            <div class="route-line" aria-hidden="true">
+              <span class="place">新横浜</span>
+              <span class="track"><span class="dur">約1時間52分</span></span>
+              <span class="place">京都</span>
+            </div>
+            <p>9:50、京都駅に到着。八条口からバスで四条河原町へ、乗り換えて市バスで岡崎方面へ向かいます。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E9%83%BD%E9%A7%85%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>京都駅を地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-bf859f20e6a9.jpg.b64" alt="京うどん生麺処 岡北の看板" width="800" height="534" loading="lazy">
+            <figcaption class="caption">岡崎 — 京うどんの名店</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">11:00</span><span class="move">京都駅八条口からバス約40分（四条河原町で乗り換え）</span></div>
+            <h3>岡北でお昼ごはん</h3>
+            <p>10:32頃に着いて、開店を待つあいだに岡崎の空気を味わいます。お昼は京うどんを。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B2%A1%E5%8C%97%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E5%B7%A6%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>岡北を地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-d7af5d9be9b8.jpg.b64" alt="南禅寺の水路閣。レンガ造りのアーチ橋" width="1180" height="724" loading="lazy">
+            <figcaption class="caption">南禅寺・水路閣</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">食後</span><span class="move">岡北から徒歩約10分</span></div>
+            <h3>南禅寺・水路閣をお散歩</h3>
+            <p>レンガのアーチが連なる水路閣まで、東山の麓をのんびり歩きます。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%97%E7%A6%85%E5%AF%BA%20%E6%B0%B4%E8%B7%AF%E9%96%A3%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E5%B7%A6%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>水路閣を地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-d3b863441438.jpg.b64" alt="無鄰菴の庭園。芝生と小川、東山の借景" width="1536" height="1022" loading="lazy">
+            <figcaption class="caption">無鄰菴 — 東山を借景にした庭</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">13:00</span><span class="move">南禅寺から徒歩約10分</span></div>
+            <h3>無鄰菴でお庭と抹茶</h3>
+            <p>東山を借景にした庭園で、約45分。冬の澄んだ空気と、静かな水の音を楽しんで、13:45に宿へ向かいます。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%A1%E9%84%B0%E8%8F%B4%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E5%B7%A6%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>無鄰菴を地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-86ca9947cc8a.jpg.b64" alt="空庭テラス京都 別邸のエントランス。灯籠に照らされた門構えの外観" width="1024" height="684" loading="lazy">
+            <figcaption class="caption">空庭テラス京都 別邸 — エントランス</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">14:00<small>頃</small></span><span class="move">13:45 無鄰菴を出発・タクシー約10分</span></div>
+            <h3>空庭テラス京都 別邸にチェックイン</h3>
+            <p>鴨川と先斗町にほど近いお宿にチェックイン。荷物を置いて、すぐチームラボへ出発します。客室の露天風呂と屋上の足湯テラスは、夕方と夜のお楽しみに。</p>
+            <div class="tags"><span>客室露天風呂</span><span>屋上足湯テラス</span></div>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9B%9B%E6%9D%A1%E6%B2%B3%E5%8E%9F%E7%94%BA%E6%B8%A9%E6%B3%89%20%E7%A9%BA%E5%BA%AD%E3%83%86%E3%83%A9%E3%82%B9%E4%BA%AC%E9%83%BD%20%E5%88%A5%E9%82%B8%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%8B%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>お宿を地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-86fc5281bee3.jpg.b64" alt="チームラボ バイオヴォルテックス京都の光の作品" width="1600" height="1067" loading="lazy">
+            <figcaption class="caption">チームラボ バイオヴォルテックス京都</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">14:15<small>頃</small></span><span class="move">宿からタクシー約10分</span></div>
+            <h3>チームラボで光に包まれる</h3>
+            <p>滞在は約2.5時間。花と光、水と泡。歩くたびに景色が変わる、没入の時間をたっぷりと。16:45頃に出て、宿へ戻ります。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%20%E3%83%90%E3%82%A4%E3%82%AA%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%86%E3%83%83%E3%82%AF%E3%82%B9%E4%BA%AC%E9%83%BD%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8D%97%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>チームラボを地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-23dbae832f88.jpg.b64" alt="空庭テラス京都の屋上足湯テラスで足を浸す様子" width="500" height="375" loading="lazy">
+            <figcaption class="caption">空庭テラス京都 — 屋上足湯テラス</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">17:00</span><span class="move">16:45頃 チームラボを出発・タクシー約15分</span></div>
+            <h3>屋上足湯で、夕陽を眺める</h3>
+            <p>宿に戻って屋上へ。日の入りは17:11。夕陽が東山に沈むところを眺めながら、足湯でほっとひと息。18:40頃に宿を出て、徒歩約5分で先斗町へ向かいます。</p>
+            <div class="tags"><span>屋上足湯テラス</span><span>日の入り 17:11</span></div>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9B%9B%E6%9D%A1%E6%B2%B3%E5%8E%9F%E7%94%BA%E6%B8%A9%E6%B3%89%20%E7%A9%BA%E5%BA%AD%E3%83%86%E3%83%A9%E3%82%B9%E4%BA%AC%E9%83%BD%20%E5%88%A5%E9%82%B8%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%8B%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>お宿を地図で開く</a>
+          </div>
+        </article>
+      </li>
+    </ol>
+
+    <figure class="interlude reveal">
+      <img src="" data-b64-src="assets-b64/img-e0469b33c895.jpg.b64" alt="夕暮れの先斗町。提灯が灯る石畳の路地" width="720" height="960" loading="lazy">
+      <figcaption>
+        <div class="cap-t">先斗町の夜</div>
+        <div class="cap-s">提灯の灯る路地を抜けて、温かい鍋の待つお店へ</div>
+      </figcaption>
+    </figure>
+
+    <ol class="timeline">
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo tall">
+            <img src="" data-b64-src="assets-b64/img-d51a61a1f710.jpg.b64" alt="しゃぶしゃぶ用に薄く切られた牛肉" width="1024" height="1013" loading="lazy" style="object-position:center 64%">
+            <figcaption class="caption">先斗町しゃぶしゃぶすき焼き きらく</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">19:00</span><span class="move">18:40頃 宿を出て徒歩約5分</span></div>
+            <h3>きらくでしゃぶしゃぶ・すき焼き</h3>
+            <p>京町家で、店内の席に落ち着いて。冬の夜に、しゃぶしゃぶで温まります。</p>
+            <div class="tags"><span>しゃぶしゃぶ・すき焼き</span><span>店内席</span></div>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%85%88%E6%96%97%E7%94%BA%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6%E3%81%99%E3%81%8D%E7%84%BC%E3%81%8D%20%E3%81%8D%E3%82%89%E3%81%8F%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>きらくを地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card type">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-356566587b6e.jpg.b64" alt="空庭テラス京都 別邸の客室露天風呂。夕暮れの東山を望むテラス" width="940" height="820" loading="lazy" style="object-position:center 58%">
+            <figcaption class="caption">空庭テラス京都 別邸 — 客室露天風呂</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">21:00<small>頃</small></span><span class="move">先斗町から徒歩約5分</span></div>
+            <h3>宿に戻り、客室露天風呂</h3>
+            <p>貴腐ワインorアイスワインとともに、冬の夜風と湯気の中で1日目の余韻をゆっくりと。</p>
+          </div>
+        </article>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 2日目 -->
+  <section class="day" id="day2">
+    <div class="day-head reveal">
+      <div class="num" aria-hidden="true">02</div>
+      <div class="meta">
+        <p class="date">2027.1.19 TUE</p>
+        <h2>2日目 — 鴨川の朝から、祇園の夕方へ</h2>
+        <p>朝はお風呂と足湯で目覚めて、鴨川沿いで朝ごはん。お香作りと錦市場、いちご抹茶パフェ、花見小路のお散歩。夕方の軽いごはんは、湯豆腐・湯葉・おばんざいの3案からその日の気分で。</p>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="stop reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-ccf19df1ed73.jpg.b64" alt="鴨川と先斗町の町並み" width="1600" height="1067" loading="lazy">
+            <figcaption class="caption">鴨川 — 朝の光の中で</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">朝</span><span class="move">お宿にて</span></div>
+            <h3>客室露天風呂と屋上足湯</h3>
+            <p>東山の稜線を眺めながら、ゆっくりと目覚める朝。</p>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-679c406dc570.jpg.b64" alt="鴨川沿いに建つKactoの外観" width="1024" height="682" loading="lazy">
+            <figcaption class="caption">Kacto — 鴨川沿いのダイニング</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">8:30</span><span class="move">宿から徒歩約8分</span></div>
+            <h3>Kactoで朝ごはん</h3>
+            <p>四条大橋を渡って、鴨川と東山が見える窓際へ。パンケーキやコンボプレートでブランチを。食後は宿に戻って、チェックアウトまでお部屋と足湯でゆっくりと。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kacto%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Kactoを地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card type">
+          <div class="body">
+            <div class="time-row"><span class="time">11:00</span><span class="move">チェックアウト</span></div>
+            <h3>荷物を宿に預けて、街へ</h3>
+            <p>荷物は宿に預けたまま、身軽に河原町・錦・祇園を巡ります。受け取りは夕方、京都駅へ向かう前に。</p>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-1711e6be018a.jpg.b64" alt="お香作り体験。乳鉢で香料をすり混ぜる手元" width="1200" height="900" loading="lazy">
+            <figcaption class="caption">mikou — 烏丸御池のお香作り体験</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">11:15</span><span class="move">宿から烏丸御池へ</span></div>
+            <h3>mikouでお香作り</h3>
+            <p>烏丸御池のmikouで、約60分。香料を調合して、自分だけのお香を作ります。旅の思い出を、香りで持ち帰る時間です。</p>
+            <div class="tags"><span>お香作り 約60分</span></div>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=mikou%20%E7%83%8F%E4%B8%B8%E5%BE%A1%E6%B1%A0%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>お店を地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-7db27a442477.jpg.b64" alt="錦市場のアーケードと店先" width="1600" height="1067" loading="lazy">
+            <figcaption class="caption">錦市場 — 色と香りがあふれる「京の台所」</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">12:30</span><span class="move">烏丸御池から徒歩</span></div>
+            <h3>錦市場でお昼ごはん</h3>
+            <p>「京の台所」で食べ歩き。湯葉クリームコロッケ、だし巻、生麩田楽など、少しずついろいろと。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8C%A6%E5%B8%82%E5%A0%B4%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>錦市場を地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo tall">
+            <img src="" data-b64-src="assets-b64/img-a0ac87394939.jpg.b64" alt="伊藤久右衛門のいちご抹茶パフェ。国産いちごがたっぷりのっている" width="560" height="840" loading="lazy" style="object-position:center 18%">
+            <figcaption class="caption">伊藤久右衛門 祇園四条店</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">14:00</span><span class="move">錦市場から祇園四条へ</span></div>
+            <h3>伊藤久右衛門 祇園四条店でいちご抹茶パフェ</h3>
+            <p>午後のひと息に、祇園四条の茶房へ。国産いちごの甘酸っぱさと宇治抹茶のほろ苦さを、ゆっくり味わいます。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BC%8A%E8%97%A4%E4%B9%85%E5%8F%B3%E8%A1%9B%E9%96%80%20%E7%A5%87%E5%9C%92%E5%9B%9B%E6%9D%A1%E5%BA%97%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>伊藤久右衛門を地図で開く</a>
+          </div>
+        </article>
+      </li>
+
+      <li class="stop reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card">
+          <figure class="photo">
+            <img src="" data-b64-src="assets-b64/img-a6aebe80b5fb.jpg.b64" alt="夕暮れの祇園・花見小路。灯りがともり始めた町並み" width="800" height="450" loading="lazy">
+            <figcaption class="caption">祇園・花見小路 — 灯りのともり始める頃</figcaption>
+          </figure>
+          <div class="body">
+            <div class="time-row"><span class="time">15:30</span><span class="move">祇園四条から徒歩</span></div>
+            <h3>祇園・花見小路を散歩</h3>
+            <p>石畳の通りと町家の格子、夕方に向けて灯りがともり始める祇園をのんびりと。夕ごはんのお店へ向かうまでの、冬の夕暮れの時間です。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%8A%B1%E8%A6%8B%E5%B0%8F%E8%B7%AF%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>花見小路を地図で開く</a>
+          </div>
+        </article>
+      </li>
+    </ol>
+
+    <div class="courses" id="dinner">
+      <div class="dinner-head reveal">
+        <p class="dinner-time">17:00<span>頃</span></p>
+        <h3>夕方の軽いごはん — 3案から選ぶ</h3>
+        <p>新幹線の前に、京都らしいものを軽く。湯豆腐、湯葉、おばんざい。その日の気分でどうぞ。A・Cは17:00頃、Bは17:30に始めて、18:15頃に食事を終えます。</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="夕方の軽いごはん">
+        <button role="tab" id="tab-a" aria-selected="true" aria-controls="dinner-a" data-panel="dinner-a">A<small>湯豆腐・こたつ席</small></button>
+        <button role="tab" id="tab-b" aria-selected="false" aria-controls="dinner-b" data-panel="dinner-b" tabindex="-1">B<small>湯葉</small></button>
+        <button role="tab" id="tab-c" aria-selected="false" aria-controls="dinner-c" data-panel="dinner-c" tabindex="-1">C<small>おばんざい</small></button>
+      </div>
+
+      <!-- A 湯豆腐 -->
+      <div class="panel active" id="dinner-a" role="tabpanel" aria-labelledby="tab-a">
+        <div class="course-hero">
+          <img src="" data-b64-src="assets-b64/img-d32e13bbc061.jpg.b64" alt="京料理 眺河 先斗町 華のテラス席。チェック柄のこたつ布団をかけた席から、夜の鴨川と対岸の南座を眺める" width="1000" height="611" loading="lazy">
+          <div class="txt">
+            <div class="letter">A — 湯豆腐</div>
+            <h3>京料理 眺河 先斗町 華</h3>
+            <p>鴨川沿いのこたつ席で、豆乳湯豆腐を温かく。</p>
+          </div>
+        </div>
+        <ol class="course-steps">
+          <li>
+            <div class="when">味わい</div>
+            <div class="what">こたつと湯豆腐</div>
+            <p>冬の鴨川を眺めながら、こたつで温まる湯豆腐。寒い夕方にいちばん似合う一席です。</p>
+          </li>
+          <li>
+            <div class="when">営業時間</div>
+            <div class="what">17:00〜23:00</div>
+            <p>定休日なし。17:00頃に入って、18:15頃までゆっくりと。</p>
+          </li>
+          <li>
+            <div class="when">場所</div>
+            <div class="what">先斗町、宿から徒歩約5分</div>
+            <p>3案の中で宿に一番近く、帰りも安心です。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E6%96%99%E7%90%86%20%E7%9C%BA%E6%B2%B3%20%E5%85%88%E6%96%97%E7%94%BA%20%E8%8F%AF%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>眺河を地図で開く</a>
+          </li>
+        </ol>
+      </div>
+
+      <!-- B 湯葉 -->
+      <div class="panel" id="dinner-b" role="tabpanel" aria-labelledby="tab-b">
+        <div class="course-hero">
+          <img src="" data-b64-src="assets-b64/img-ee3ceab53429.jpg.b64" alt="ゆばんざい こ豆やの生湯葉。箸で持ち上げた湯葉と小鉢" width="640" height="425" loading="lazy">
+          <div class="txt">
+            <div class="letter">B — 湯葉</div>
+            <h3>ゆばんざい こ豆や 錦店</h3>
+            <p>湯葉創作料理。生湯葉と、湯葉の生春巻き。</p>
+          </div>
+        </div>
+        <ol class="course-steps">
+          <li>
+            <div class="when">味わい</div>
+            <div class="what">湯葉づくし</div>
+            <p>生湯葉のお刺身から湯葉の生春巻きまで、湯葉をいろいろな形で楽しめる有名店です。</p>
+          </li>
+          <li>
+            <div class="when">営業時間</div>
+            <div class="what">夕食 17:30〜22:30</div>
+            <p>水曜定休。17:30の開店に合わせて入り、18:15頃に食事を終えます。</p>
+          </li>
+          <li>
+            <div class="when">場所</div>
+            <div class="what">錦小路通、宿から徒歩約15分</div>
+            <p>お昼に歩いた錦市場の近く。食後は宿まで歩いて荷物を受け取ります。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%86%E3%81%B0%E3%82%93%E3%81%96%E3%81%84%20%E3%81%93%E8%B1%86%E3%82%84%20%E9%8C%A6%E5%BA%97%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%AD%E4%BA%AC%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>こ豆やを地図で開く</a>
+          </li>
+        </ol>
+      </div>
+
+      <!-- C おばんざい -->
+      <div class="panel" id="dinner-c" role="tabpanel" aria-labelledby="tab-c">
+        <div class="course-hero">
+          <img src="" data-b64-src="assets-b64/img-e6eb423f040f.jpg.b64" alt="ぎをん まんざらの店内。梁の見える元お茶屋の町家の一室" width="1024" height="682" loading="lazy">
+          <div class="txt">
+            <div class="letter">C — おばんざい</div>
+            <h3>ぎをん まんざら</h3>
+            <p>元お茶屋の町家で、日替わりおばんざい約15種類。</p>
+          </div>
+        </div>
+        <ol class="course-steps">
+          <li>
+            <div class="when">味わい</div>
+            <div class="what">おばんざいと町家の雰囲気</div>
+            <p>梁と土壁、灯りの落ち着いた元お茶屋の町家で、小鉢のおばんざいを少しずつ。雰囲気と近さのバランスがよい一軒です。</p>
+          </li>
+          <li>
+            <div class="when">営業時間</div>
+            <div class="what">17:00〜24:00</div>
+            <p>定休日なし。17:00頃に入って、18:15頃までゆっくりと。</p>
+          </li>
+          <li>
+            <div class="when">場所</div>
+            <div class="what">祇園、宿から徒歩約10分</div>
+            <p>花見小路のお散歩の流れでそのまま入れます。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8E%E3%82%92%E3%82%93%20%E3%81%BE%E3%82%93%E3%81%96%E3%82%89%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>まんざらを地図で開く</a>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <ol class="timeline" style="margin-top:52px">
+      <li class="stop reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card type">
+          <div class="body">
+            <div class="time-row"><span class="time">18:30<small>頃</small></span><span class="move">宿で荷物を受け取り・タクシーで京都駅へ</span></div>
+            <h3>荷物を受け取って、京都駅へ</h3>
+            <p>18:15頃に食事を終えて宿へ戻り、18:30頃に預けた荷物を受け取ります。タクシーで京都駅へ向かい、19:00頃に到着。お土産を見る。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E9%83%BD%E9%A7%85%2C%20%E4%BA%AC%E9%83%BD%E5%B8%82" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>京都駅を地図で開く</a>
+          </div>
+        </article>
+      </li>
+      <li class="stop major reveal">
+        <span class="node" aria-hidden="true"></span>
+        <article class="card type">
+          <div class="body">
+            <div class="time-row"><span class="time">19:30</span><span class="move">東海道新幹線</span></div>
+            <h3>京都を出発、新横浜へ</h3>
+            <div class="route-line" aria-hidden="true">
+              <span class="place">京都</span>
+              <span class="track"><span class="dur">約1時間54分</span></span>
+              <span class="place">新横浜</span>
+            </div>
+            <p>21:24、新横浜駅に到着。冬の京都の余韻を胸に、帰路につきます。</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E6%A8%AA%E6%B5%9C%E9%A7%85%2C%20%E6%A8%AA%E6%B5%9C%E5%B8%82" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>新横浜駅を地図で開く</a>
+          </div>
+        </article>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<section class="closing">
+  <img src="" data-b64-src="assets-b64/img-ccf19df1ed73.jpg.b64" alt="" width="1600" height="1067" loading="lazy">
+  <div class="inner reveal">
+    <div class="rule" aria-hidden="true"></div>
+    <h2>冬の京都で、<br>よい二日間を。</h2>
+    <p>2027.1.18 – 19</p>
+  </div>
+</section>
+
+<footer>京都 一泊二日　2027年1月18日 — 19日</footer>
+
+<script>
+(function(){
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs button[role="tab"]'));
+  function select(tab, focus){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute('data-panel'));
+      if(panel) panel.classList.toggle('active', on);
+    });
+    if(focus) tab.focus();
+  }
+  tabs.forEach(function(tab, i){
+    tab.addEventListener('click', function(){ select(tab, false); });
+    tab.addEventListener('keydown', function(e){
+      var next = null;
+      if(e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+      if(e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      if(next){ e.preventDefault(); select(next, true); }
+    });
+  });
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold: 0.08, rootMargin: '0px 0px -6% 0px'});
+    els.forEach(function(el){
+      io.observe(el);
+      el.addEventListener('focusin', function(){ el.classList.add('in'); });
+    });
+  }
+})();
+</script>
+
+<script>
+document.querySelectorAll('img[data-b64-src]').forEach(async el=>{
+  try{
+    const r=await fetch(el.getAttribute('data-b64-src'));
+    const t=(await r.text()).trim();
+    el.src='data:image/jpeg;base64,'+t;
+  }catch(e){}
+});
+</script>
+</body>
+</html>
